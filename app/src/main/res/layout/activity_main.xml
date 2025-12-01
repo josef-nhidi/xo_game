@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- App Logo/Icon Area -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="40dp">
+
+            <!-- Title with modern styling -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="X-O Game"
+                android:textSize="48sp"
+                android:textStyle="bold"
+                android:textColor="#035CC2"
+                android:letterSpacing="0.05"
+                android:shadowColor="#80000000"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="4"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tic-Tac-Toe"
+                android:textSize="16sp"
+                android:textColor="#028DF6"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- Card for Symbol Selection -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:elevation="8dp"
+            android:radius="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="#F8F9FA">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Choisir votre symbole"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="16dp"
+                    android:layout_gravity="center"/>
+
+                <RadioGroup
+                    android:id="@+id/radioGroupSymbol"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center">
+
+                    <RadioButton
+                        android:id="@+id/radioX"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        android:layout_weight="1"
+                        android:text="❌"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:button="@null"
+                        android:background="@drawable/radio_selector_x"
+                        android:textColor="@drawable/radio_text_selector"
+                        android:layout_marginEnd="8dp"/>
+
+                    <RadioButton
+                        android:id="@+id/radioO"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        android:layout_weight="1"
+                        android:text="⭕"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:button="@null"
+                        android:background="@drawable/radio_selector_o"
+                        android:textColor="@drawable/radio_text_selector"
+                        android:layout_marginStart="8dp"/>
+                </RadioGroup>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Card for Game Count Selection -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:elevation="8dp"
+            android:radius="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="#F8F9FA">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre de parties"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="12dp"
+                    android:layout_gravity="center"/>
+
+                <Spinner
+                    android:id="@+id/spinnerGames"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/spinner_background"
+                    android:padding="12dp"
+                    android:popupBackground="@android:color/white"
+                    android:spinnerMode="dropdown"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Action Buttons -->
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="JOUER"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:background="@drawable/button_play"
+            android:elevation="6dp"
+            android:layout_marginBottom="12dp"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnPrinciple"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Principe du jeu"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:background="@drawable/button_principle"
+            android:elevation="4dp"
+            android:layout_marginBottom="12dp"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnLoadTournament"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Dernier tournoi"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:background="@drawable/button_tournament"
+            android:elevation="4dp"
+            android:stateListAnimator="@null"/>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bonne chance!"
+            android:textSize="14sp"
+            android:textColor="#999999"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+</ScrollView>
